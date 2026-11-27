@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Urvish Agrawal 👋
 
-<!--
-**1255urvish/1255urvish** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Software Developer | Java | Python | MySQL
 
-Here are some ideas to get you started:
+I'm a Computer Science Engineering graduate passionate about software development and problem-solving.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 B.Tech in Computer Science & Engineering
+- 💻 Interested in Java and Python development
+- 🗄️ Knowledge of MySQL
+- 🌱 Practicing Data Structures and Algorithms
+- 🎯 Looking for entry-level Software Developer opportunities
+
+### 🛠️ Technical Skills
+
+- **Programming:** Java, Python
+- **Database:** MySQL
+- **Tools:** Git, GitHub, VS Code
+
+### 📌 What I'm Working On
+- Java programming and DSA
+- Backend development
+- Practical software development projects
+
+### 📫 Connect With Me
+
+- GitHub: https://github.com/1255urvish
